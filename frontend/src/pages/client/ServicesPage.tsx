@@ -87,7 +87,7 @@ export function ServicesPage() {
               className="bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between"
             >
               <div>
-                <span className="inline-block text-xs font-semibold uppercase tracking-wider text-[#C6A15B] mb-1">
+                <span className="inline-block text-xs font-semibold uppercase tracking-wider text-[#8A6A28] mb-1">
                   {svc.category}
                 </span>
                 <h2 className="text-lg font-bold text-[#142B4A] mb-2">{svc.name}</h2>

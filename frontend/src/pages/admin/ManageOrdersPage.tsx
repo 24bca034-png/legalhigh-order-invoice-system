@@ -56,6 +56,7 @@ export function ManageOrdersPage() {
           className="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-sm"
         />
         <select
+          aria-label="Filter orders by status"
           value={statusFilter}
           onChange={(e) => setStatusFilter(e.target.value)}
           className="px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white"

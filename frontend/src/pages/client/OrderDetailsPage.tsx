@@ -124,7 +124,7 @@ export function OrderDetailsPage() {
               <li key={h.id} className="text-sm">
                 <p className="font-semibold">{h.toStatus}</p>
                 {h.note && <p className="text-xs text-slate-600">{h.note}</p>}
-                <p className="text-[11px] text-slate-400">
+                <p className="text-[11px] text-slate-600">
                   {new Date(h.createdAt).toLocaleString('en-IN')}
                 </p>
               </li>

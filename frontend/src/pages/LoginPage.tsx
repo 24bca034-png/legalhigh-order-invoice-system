@@ -39,7 +39,7 @@ export function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-[#F5F7FA] px-4 py-10">
+    <main className="min-h-screen flex items-center justify-center bg-[#F5F7FA] px-4 py-10">
       <div className="max-w-md w-full bg-white rounded-2xl shadow-md border border-slate-200 p-8">
         <div className="text-center mb-6">
           <Link to="/" className="inline-flex items-center gap-2 text-[#142B4A]">
@@ -131,6 +131,6 @@ export function LoginPage() {
           </Link>
         </p>
       </div>
-    </div>
+    </main>
   );
 }
