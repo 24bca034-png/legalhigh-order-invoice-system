@@ -1,0 +1,16 @@
+{
+  "name": "legalhigh-order-invoice-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Legalhigh Order & Invoice Management System for a mid-size corporate law firm",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "prisma:generate": "npm --prefix backend run prisma:generate",
+    "prisma:migrate": "npm --prefix backend run prisma:migrate",
+    "prisma:seed": "npm --prefix backend run prisma:seed"
+  }
+}

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #142B4A;
+    --color-secondary: #243F63;
+    --color-bg: #F5F7FA;
+    --color-accent: #C6A15B;
+    --color-success: #198754;
+    --color-danger: #DC3545;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F5F7FA;
+    color: #142B4A;
+  }
+
+  h1, h2, .font-serif-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  /* WCAG 2.1 AA visible focus indicators */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid #C6A15B;
+    outline-offset: 2px;
+  }
+}
